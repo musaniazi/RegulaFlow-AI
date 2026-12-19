@@ -1,0 +1,11 @@
+streamlit>=1.36.0
+groq>=0.11.0
+pandas>=2.0.0
+pydantic>=2.0.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+pymupdf>=1.24.0
+pytesseract>=0.3.10
+pillow>=10.0.0
+chromadb>=0.5.5
+pysqlite3-binary; sys_platform == "linux"
